@@ -1,7 +1,131 @@
 {
-  "updated": "2026-12-14T10:28:02.292Z",
-  "beauty": [],
-  "global": [],
-  "sns": [],
-  "ai": []
+  "updated": "2026-12-15T16:24:26.859Z",
+  "beauty": [
+    {
+      "title": "대전TP, 화장품·바이오산업 키운다…대한화장품산업연구원과 협약",
+      "summary": "연합뉴스TV · 12/14",
+      "tag": "뷰티트렌드",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13cGtiX1diMUVlYW9XUVlabjFQR1FWeExzUjJHRDQxTG9tOENQYXlxNk1uSk1HRktsUXgzSHNfR2ZZNDFSdmxPTExZMXZwOW9qSDMxLVB6YjFsZXlHazI3R0Z6aEZMMVE?oc=5"
+    },
+    {
+      "title": "기획 화장품 산업 / K-뷰티 수출길 넓힌 규제외교…원료·용기 조달 지원도 과제",
+      "summary": "www.4ihjnews.com · 12/15",
+      "tag": "뷰티트렌드",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpdGhFaVpPdzhTMXBSci1PSEVNeWMweFBRaVppeTM0clhXM3VCbkU3SjdkUjg3Yy1CcEhGY0VwVTEwUll0WnFlbkJGVHUzempfeWpwTmNDdjM5OHdOaklqMHlPdzhBdVpiTG5QZlp3?oc=5"
+    },
+    {
+      "title": "제주대-㈜머지랩, 제주 화장품 AI 기반 바이오 화장품 산업 활성화 협약",
+      "summary": "헤드라인제주 · 12/14",
+      "tag": "뷰티트렌드",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aUVVNVVlYSDJ1aVdMOEhKTFY4ZnlXVVVsWEMyY3NTY0Jna1IzZVBwdEVpR2pXemc5cnRDU1VtaXpGcWE3ZmxDOWZiNy1jM3NWWXR4NmhMeEVyYmRERXVDTkRCVGx4dXpmYWN6c25uenhVUGs?oc=5"
+    },
+    {
+      "title": "대한화장품산업연구원, 제9차 규제 세미나서 美·EU 등 5개 시장 화장품 수출 실무 점검",
+      "summary": "코스인코리아닷컴 · 12/13",
+      "tag": "뷰티트렌드",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xejBGc0ZjeEd5MWllVkl4b0JNejRuUk9aTVltcmdwQXg4dU5IUFBPb0VBNUFYVmMyandLMmZHa2dJT0oyOENjdEREZ24wcmZ6NERIZ0xybU9NdFowaW1DYw?oc=5"
+    },
+    {
+      "title": "[2026 결산] 수출 신기록 쓴 K뷰티 … 패션·뷰티 판 바꼈다",
+      "summary": "뉴데일리 경제 · 12/15",
+      "tag": "뷰티트렌드",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ZMFN5QW4xNXlXd3dERkc4dy1SbloxX2JkRFlhdFBwQmNWSnU5OGtPUkNZX2Q0bTktWmVtcEdjdFlsZ1N4YnEySnFFVVR6MnVfaGdfS21CbDFrd3picGJnS21QZGNWemtXT01KNkwxLUhzOXpJdHJQeGRpTdIBgAFBVV95cUxPX1VGUHRRbktVWEU1UE9xVENxdTJVMmFGT2xiWWh2UTBWWE9NdTlXeGhYX1dmQ1BDTHNhMGZPSWdyd19Kd1R4Tl9OVWdSNzlrYmxSSVJGWVF5X1MxMDJUdzkwbW56bnNpeEZvR0MtQzBENFlsMmxOX09CcEhIUlZuSQ?oc=5"
+    }
+  ],
+  "global": [
+    {
+      "title": "올리브영, 글로벌몰 900만명 돌파...K뷰티 해외진출 판 바꾼다",
+      "summary": "재외동포신문 · 12/15",
+      "tag": "글로벌",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuejlla2syVlRWNlZCWFlveWtsTFBOX3duTkxlZUNzT2VzX0lCX1JocEJLTG40b2dDcWFrUmQ1R01sV2R0bGFzRE56UkJ4ZVVYcWVJNTJiNTV4dXZiQVdVM1JKWFlicEhnaDJZZQ?oc=5"
+    },
+    {
+      "title": "식약처, 브라질·인도네시아·베트남·중국 등 K-뷰티 글로벌 시장 공략 적극 지원",
+      "summary": "파이낸스스코프 · 12/15",
+      "tag": "글로벌",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lSzJORGVBa1Q5QWlQeHFKY05XWkR5MUpHQXJ4NUg3bXpsYVU2ZUtCejNtMjFjUXFmVGwyVkRhektTX090NldtRTJRbEZHOF9nS1dqS0JPVVA5ZmROVFRJZjAtT0oxTG5xT2c?oc=5"
+    },
+    {
+      "title": "K뷰티 글로벌 광고 투자 4년 새 23배 급증",
+      "summary": "주간신문씨엠엔 · 12/15",
+      "tag": "글로벌",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwd1pWVnYwVDJSRVh6dWpkeTRTTGJackVkRjY1eVowdGxLY3ZBSWoyUmlLUVhpNlFtM01PV1Z1TnBZTTFIYkduLXBZT0hUQTI3SzJGUklHa2N5TnFmQnJkcHpYQmZPMGc4ZjBV?oc=5"
+    },
+    {
+      "title": "식약처, 규제 외교 강화…K뷰티 글로벌 시장 확대 지원",
+      "summary": "팜뉴스 · 12/15",
+      "tag": "글로벌",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OMUVQRFlWRWFETmN6MFo4bXJBUWp0c1lSbjgtaGM5R2JwQ0RfZ0pmZUhvNlJTei1Wal9HbFpFNnpxTS1jRXJrX3Q3ZGFDVENKczl2cTdGZkZUaUhXZmZEUWNLNE93VFBpVGxNcQ?oc=5"
+    },
+    {
+      "title": "K뷰티 열풍에 올리브영 글로벌몰 성장세…월간 이용자 900만명",
+      "summary": "전남일보|진일보 · 12/15",
+      "tag": "글로벌",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNdTM2blp2OE1OazF2SE1LbWpmNDRmQVlsd19qaUUtenNBcG5LYVJ3Nk1NVTVyN002YnJ5blVaSC1HQU1jWWc1eHZjU1dISlZlUzFQaC1vTV9SbTlMRjFOVFNpSjF4ZmRkUnloS3dYNA?oc=5"
+    }
+  ],
+  "sns": [
+    {
+      "title": "CJ제일제당, 비비고 인스타 조회 251% 증가…AI 마케팅 조직 확대",
+      "summary": "뉴스락 · 12/10",
+      "tag": "SNS",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9pSU9OV21TVEpaM0dNLTlzYVJ6aUNTaXhVbHJ1dnBjUlJDYkJlUzg4MHpIRjgxNVJ1bTZzYmRvZThObVNxMXdsSEVvdzhtbmFkQ0o2cEN1UVU4MUljUkw3a0NYdG5WazF2WmJRZg?oc=5"
+    },
+    {
+      "title": "CJ제일제당, 소비자 트렌드를 제품·콘텐츠로…AI 접목 마케팅 경쟁력 강화",
+      "summary": "나눔경제뉴스 · 12/10",
+      "tag": "SNS",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94TXlfaUJzWXZmZmZRQ1oyNFRLb0dwdXJkN0hOdVhVSUZKSENpT19oSGZRcG9YZEkyXzNJWUdONFV5MjhwY1dOak5lRHdqRTVZQ1NzT09Xay12YXdXSkdRNloyQmhpb21mcVE3MQ?oc=5"
+    },
+    {
+      "title": "CJ제일제당, 트렌드 분석부터 광고까지 직접…비비고 SNS 조회 3.5배",
+      "summary": "뉴스웍스 · 12/10",
+      "tag": "SNS",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9LYTVINXZBYzZVbFZ6SXo2YU42ZmRmWmdZX0FvbUdzbUphdzRPUllSMEFfd3IwNkVMUG9yYUpNaFZnNjlMdDlGc3pDbEowSkNsYmNsZFY0V3h3cTZPdURJWDVqWGNlZ18tWkJWUmxpc9IBc0FVX3lxTFBzWEp4OGxIMk1vYlQxcFl1YTVZbDJ1UktFNUg4R09WMG1BMDdvVVV2VGRuYzNYZUFLRXcwNF9WN0gxZW5zczVZVjlRZmZVbktwVnBYdzZ4UGJ0eE4zSnNLc1RzcXNmQ0hMUVNHdnhNSEVBZjQ?oc=5"
+    },
+    {
+      "title": "소비자 트렌드를 콘텐츠와 제품으로… CJ제일제당, 경계 넘나드는 마케팅으로 브랜드 경쟁력 강화",
+      "summary": "dhns.co.kr · 12/10",
+      "tag": "SNS",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5kUlB1aDdSd2d5Y1A0WUxxV2RiS2syMHBWZThLX3NiU1Q3cERpQkF2RDFMWWhlM09ndl8yQUNUbzhYZDNJRm9aX2ZyY0pMOXlTVVMyb04wTnNJWUZWZ3JDS0FiTE9SOHM?oc=5"
+    },
+    {
+      "title": "AI로 트렌드 읽고 제품 구현까지…CJ제일제당, 비비고 SNS 조회수 251%↑",
+      "summary": "전자신문 · 12/10",
+      "tag": "SNS",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zN3VLV2wtcUo4UDNqQ1lzUWRDcGNoMFNKMTZoRHRhWlJxZGl6SVk1MGs3azFLbXNFR2o0MlNWOUp4cGNFdFVEcTNKd0RRZw?oc=5"
+    }
+  ],
+  "ai": [
+    {
+      "title": "“장바구니 고객에 신상품 알려 줘”…플래티어, 대화형 AI 마케팅 구현",
+      "summary": "디지털데일리 · 12/15",
+      "tag": "AI",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4eEFPb2NyWkU4LXpQVUZWY1gxbWlnMnh6ZGxvM2hWaDQ0MXprQnM0aU9qM0NCelJCcWprZi1Ba3hzdDdzMU5YWE9HLUZaN3NfRDhEWjNKNS1Nazd5eFhkWklmU1c?oc=5"
+    },
+    {
+      "title": "플래티어, 클로드와 그루비 연결…대화만으로 AI 마케팅 캠페인 운영",
+      "summary": "전자신문 · 12/14",
+      "tag": "AI",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBCZUUzTmZpb2dxMGtKTTBEd291eGoyUGFaNjcta0ZaeEM0MWpfZXpfc2N5OGZmd1BYX0RPaFlqY1RmVVNxbERCajlvT3lHUQ?oc=5"
+    },
+    {
+      "title": "웰컴저축은행, AI 마케팅으로 디지털 광고 대상 3년 연속 은상",
+      "summary": "PRESS9 · 12/15",
+      "tag": "AI",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9XZFZ4ZExfUDVYU3pLMkxIV2txSFl5Q3lrUXppYUdiclBfX0pNYlNDaTF2ZTdFbFd1b3VYck1PQkd2RWJlRFhlTDB2Z2czc1NSLTZMc29NOG5sR1Vld3cxemlQdHM0dw?oc=5"
+    },
+    {
+      "title": "딜로이트, '디지털 파운드리' 출범…디지털 마케팅·데이터·AI 결합서비스",
+      "summary": "머니투데이 · 12/15",
+      "tag": "AI",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1TaVh4Wm5oRlJNWE10cC1zNC05YTIwVE5xdklITzc2R3FmemMtVGc1emx4R1RjUmFzeTVwanM0WHZaY3FrYXdYTjRhUXllODdwc3I0bWlUMC1DeUVrNGFwUHFJVXFFVm5h0gFuQVVfeXFMTTkxbjV3bG5ReU1jMjlfZlN4WUZtaHlXTEdULUF0VjdBVUpzOFZiZDkwMV9kRmNfeHdON2dLMXhGU3I4bFVXdW1BMzZSalhvemFuNVZtMXRROXVEV2ZxNjFwZVBSX3hUUmhackxwZUE?oc=5"
+    },
+    {
+      "title": "인천공항공사, 구글과 '인공지능(AI) 공동마케팅 협약' 체결",
+      "summary": "연합뉴스 · 12/15",
+      "tag": "AI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11ZWZacm83WUJKZGJldUM3LW10X0VVakFRNDFxRk1mOHREYjJqOVcyNFpERktsdUxQcXRSQjJqaVNVV2ZjVWlRS3JxSU1nSHoxWUw1b3dhRl9sV2s?oc=5"
+    }
+  ]
 }
